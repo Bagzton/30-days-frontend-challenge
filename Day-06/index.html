@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus: Form</title>
+</head>
+
+<body>
+    <h1>HTML Form</h1>
+    <p>This form posts data.</p>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student's Details</legend>
+            <p>
+                <label for="firstName">First Name:</label>
+                <input id="firstName" type="text" name="firstName" placeholder="Enter your first name here" required
+                    maxlength="255">
+            </p>
+            <p>
+                <label for="lastName">Last Name:</label>
+                <input id="lastName" type="text" name="lastName" placeholder="Enter your last name here" required
+                    maxlength="255">
+            </p>
+            <p>
+                <label for="user-email">Email:</label>
+                <input id="user-email" type="email" name="user-email" placeholder="eg; example@email.com" required
+                    maxlength="255">
+            </p>
+            <p>
+                <label for="user-password">Password:</label>
+                <input id="user-password" type="password" name="user-password" required
+                    placeholder="Enter your password">
+            </p>
+            <p>
+                <label for="user-phoneNumber">Phone Number:</label>
+                <input id="user-phoneNumber" type="tel" name="user-phoneNumber" placeholder="08012345678" required
+                    maxlength="11">
+            </p>
+            <p>
+                <label for="user-DOB">Date of Birth:</label>
+                <input id="user-DOB" type="date" name="user-DOB" required>
+            </p>
+            <p>Gender:
+                <input id="male" type="radio" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input id="female" type="radio" name="gender" value="Female" required>
+                <label for="female">Female</label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preference and Interests</legend>
+            <p>
+                <select id="course" name="course">
+                    <option value="">Select Course</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JavaScript</option>
+                </select>
+            </p>
+            <p>
+                <input id="reading" type="checkbox" name="interests" value="reading">
+                <label for="reading">Reading</label>
+
+                <input id="movies" type="checkbox" name="interests">
+                <label for="movies">Movies</label>
+
+                <input id="sleeping" type="checkbox" name="interests">
+                <label for="sleeping">Sleeping</label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>More Information</legend>
+            <p>
+                <label for="message">Your Message:</label>
+            </p>
+            <p>
+                <textarea id="message" name="message" cols="30" rows="10" required></textarea>
+            </p>
+        </fieldset>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+
+</html>
