@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Contact</title>
+</head>
+
+<body>
+    <header class="header">
+        <!-- Site Navigation -->
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+        <section class="card">
+            <h1 id="main_title">Contact Details</h1>
+            <p>I am eager to hear from you. Please drop your messages or enquiries below</p>
+            <form action="#" method="post">
+                <p>
+                    <label for="firstName">First Name:</label>
+                    <input id="firstName" type="text" name="firstName" autocomplete="off" placeholder="Your First Name"
+                        required maxlength="25">
+                </p>
+                <p>
+                    <label for="lastName">Last Name:</label>
+                    <input id="lastName" type="text" name="lastName" autocomplete="off" placeholder="Your Last Name"
+                        required maxlength="25">
+                </p>
+                <p>
+                    <label for="phone">Phone Number:</label>
+                    <input id="phone" type="tel" name="phone" autocomplete="off" placeholder="080xxxxxxxx" required
+                        maxlength="25">
+                </p>
+                <p>
+                    <label for="email">Email:</label>
+                    <input id="email" type="email" name="email" autocomplete="off" placeholder="example@email.com"
+                        maxlength="254" required>
+                </p>
+                <p>
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" class="textarea" name="message" placeholder="Your message here..." cols="30"
+                        rows="5" required></textarea>
+                </p>
+                <fieldset>
+                    <legend>How would you like to be contacted?</legend>
+                    <label>
+                        <input type="radio" name="contactMethod" required value="email"> Email
+                    </label>
+                    <label>
+                        <input type="radio" name="contactMethod" required value="phone"> Phone
+                    </label>
+                </fieldset>
+                <p>
+                    <button type="reset">Reset</button>
+                    <button type="submit">Submit</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <!-- Footer Nav -->
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        &copy; 2026 Alagbu Okechukwu || All Rights Reserved
+    </footer>
+</body>
+
+</html>

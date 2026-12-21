@@ -1,0 +1,132 @@
+/* Page Background */
+body {
+    background-color: #f4f7fb;
+}
+
+/* Header */
+.header {
+    background-color: #88a4df;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #0b2a6b;
+}
+
+/* Content Cards */
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+/* Profile Image Container */
+.profile_picture {
+    text-align: center;
+    margin: 20px auto;
+}
+
+/* Profile Image */
+.profile_picture img {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+/* Profile Caption */
+.profile_picture figcaption {
+    margin-top: 10px;
+    color: #0b2a6b;
+    line-height: 1.5;
+}
+
+/* Mobile Screens */
+@media (max-width: 600px) {
+    .profile img {
+        max-width: 180px;
+    }
+
+    .profile figcaption {
+        font-size: 14px;
+    }
+}
+
+/* Main Title */
+#main_title {
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* Navigation Links */
+nav a {
+    text-decoration: none;
+    color: #0b2a6b;
+}
+
+/* Navigation Lists */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    justify-content: center;
+}
+
+/* Tables */
+.table {
+    border: 1px solid #ccc;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+/* Responsive Table Container */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Table Cells */
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+footer {
+    background-color: #88a4df;
+    text-align: center;
+    padding: 20px;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #0b2a6b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
