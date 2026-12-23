@@ -1,0 +1,87 @@
+/* ===================================
+   DAY 11: CASCADE, INHERITANCE
+   AND SPECIFICITY
+=================================== */
+
+
+/* EXPERIMENT 1: INHERITANCE */
+
+body {
+    color: #333333;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: #f4f7fb;
+
+    /* Borders are not inherited */
+    border: 3px solid #88a4df;
+
+    padding: 20px;
+}
+
+
+/* EXPERIMENT 2: ELEMENT SELECTOR */
+
+h1 {
+    color: blue;
+}
+
+
+/* EXPERIMENT 3: CLASS SELECTOR */
+
+.heading {
+    color: green;
+}
+
+
+/* EXPERIMENT 4: ID SELECTOR */
+
+#title {
+    color: red;
+}
+
+
+/* EXPERIMENT 5: EQUAL SPECIFICITY */
+
+.heading {
+    color: purple;
+}
+
+
+/* EXPERIMENT 6: BOX STYLING */
+
+.box {
+    background-color: white;
+    padding: 20px;
+    border: 2px solid #cccccc;
+    border-radius: 8px;
+}
+
+
+/* EXPERIMENT 7: INHERITED PROPERTIES */
+
+.inheritance {
+    background-color: #ffffff;
+    padding: 15px;
+}
+
+
+/* ===================================
+   SPECIFICITY SCORES
+
+   1. h1
+      (0,0,0,1) - Element selector
+
+   2. .heading
+      (0,0,1,0) - Class selector
+
+   3. #title
+      (0,1,0,0) - ID selector
+
+   4. .box
+      (0,0,1,0) - Class selector
+
+   5. body
+      (0,0,0,1) - Element selector
+
+=================================== */

@@ -1,0 +1,7 @@
+DAY 11: CASCADE, INHERITANCE AND SPECIFICITY
+
+The #title selector won the CSS specificity conflict, making the heading appear red.
+
+This happened because the ID selector has higher specificity than the .heading class selector and the h1 element selector.
+
+Although the .heading rule appeared later in the stylesheet, its lower specificity prevented it from overriding the ID selector.

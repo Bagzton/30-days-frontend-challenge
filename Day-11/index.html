@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Day 11 - CSS Specificity and Inheritance</title>
+</head>
+
+<body>
+
+    <main>
+        <h1>Day 11: CSS Cascade, Inheritance and Specificity</h1>
+
+        <section>
+            <h2>Experiment 1: Which Rule Wins?</h2>
+
+            <div class="box">
+                <h1 id="title" class="heading">Who wins?</h1>
+            </div>
+
+            <p>
+                This experiment demonstrates how CSS specificity
+                determines which style is applied when multiple
+                selectors target the same element.
+            </p>
+        </section>
+
+        <section>
+            <h2>Experiment 2: Inheritance</h2>
+
+            <p class="inheritance">
+                This paragraph inherits its text colour and
+                font family from the body element.
+            </p>
+
+            <p>
+                The body border is not inherited by this paragraph.
+            </p>
+        </section>
+
+        <figure>
+            <img src="screenshots/Screenshot 2026-12-23 141601.png"
+                alt="Screenshot showing the heading and crossed out-declarations" loading="lazy" width="400">
+            <figcaption>
+                <small>Screenshot showing the heading and crossed out-declarations</small>
+            </figcaption>
+        </figure>
+
+    </main>
+
+</body>
+
+</html>
