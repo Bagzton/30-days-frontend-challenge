@@ -1,0 +1,193 @@
+/* Page Background */
+body {
+    background-color: #f7f5ef;
+    color: #1f2421;
+    font-family: 'Source Sans 3', sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    background-color: rgb(21, 32, 51);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: rgb(21, 32, 51);
+    font-family: 'Poppins', sans-serif;
+}
+
+h2 {
+    text-transform: uppercase;
+}
+
+/* Content Cards */
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+/* Hero Section */
+.hero {
+    background-image: url("../images/hero-bg.webp");
+    background-size: cover;
+    background-position: center;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    display: flex;
+justify-content: flex-end;
+align-items: flex-end;
+}
+
+.motto {
+    margin: 0 6% 4% 0;
+    padding: 6px 12px;
+    background-color: rgba(21, 32, 51, 0.8);
+    color: #ffffff;
+    border-radius: 6px;
+    text-align: center;
+    font-size: clamp(0.7rem, 2vw, 1.1rem);
+}
+
+/* Responsive Hero Section */
+@media (min-width: 700px) {
+    .hero {
+        position: relative;
+    }
+
+    .motto {
+        position: absolute;
+        left: 80%;
+        bottom: 4%;
+        transform: translateX(-50%);
+        margin: 0;
+        white-space: nowrap;
+    }
+}
+
+.job-title {
+    text-align: center;
+    font-weight: 700;
+}
+
+
+/* Main Title */
+#main_title {
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 0.05em;
+}
+
+/* Navigation Links */
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f2b84b;
+    text-decoration: underline;
+}
+
+nav a:focus-visible {
+    color: #f2b84b;
+    outline: 2px solid #f2b84b;
+    text-decoration: underline;
+}
+
+/* Navigation Lists */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    justify-content: center;
+}
+
+/* Tables */
+.table {
+    border: 1px solid #f2b84b;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+/* Responsive Table Container */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Table Cells */
+th, td {
+    border: 1px solid #f2b84b;
+    padding: 8px;
+    text-align: left;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(21, 32, 51);
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-text {
+    color: #f2b84b;
+    font-size: 0.875rem;
+    margin-top: 10px;
+}
+
+/* Form Inputs */
+input[type="text"],
+input[type="tel"],
+input[type="email"] {
+    padding: 10px;
+    border: 1px solid #a8431f;
+    border-radius: 5px;
+}
+
+.textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #a8431f;
+    border-radius: 5px;
+}
+
+fieldset {
+    border: 1px solid #a8431f;
+    border-radius: 5px;
+}
+
+/* Button */
+button {
+    background-color: #a8431f;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f2b84b;
+    color: #0f4c45;
+    text-decoration: underline;
+}
+
+/* Visually Hidden */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
