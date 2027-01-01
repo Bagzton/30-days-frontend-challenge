@@ -38,7 +38,7 @@ CSS, JavaScript, and modern web development.
 | 10 | CSS and Selectors | ✅ Completed | [View](./Day-10/cv-website/) |
 | 11 | Cascade, Inheritance and Specificity | ✅ Completed | [View](./Day-11/) |
 | 12 | Colors, Fonts and Backgrounds | ✅ Completed | [View](./Day-12/cv-website/) |
-| 13 | CSS Box Model and Display | ⏳ Upcoming | — |
+| 13 | CSS Box Model and Display | ✅ Completed | [View](./Day-13/) |
 | 14 | CSS Positioning | ⏳ Upcoming | — |
 | 15 | Flexbox | ⏳ Upcoming | — |
 | 16 | CSS Grid | ⏳ Upcoming | — |
@@ -158,9 +158,9 @@ information and essential services more accessible.
 
 🚧 **In Progress**
 
-Completed: **12 out of 30 days**
+Completed: **13 out of 30 days**
 
-Remaining: **18 days**
+Remaining: **17 days**
 
 This repository will be updated as I complete
 additional challenges.
