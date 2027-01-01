@@ -22,7 +22,7 @@ CSS, JavaScript, and modern web development.
 
 ## 📊 Challenge Progress
 
-**Current Progress: 10/30 Days**
+**Current Progress: 12/30 Days**
 
 | Day | Challenge | Status | Project |
 |-----|-----------|--------|---------|
@@ -36,8 +36,8 @@ CSS, JavaScript, and modern web development.
 | 08 | Git, GitHub and Publishing | ✅ Completed | [Documentation](./Day-08/README.md) |
 | 09 | Personal CV Website | ✅ Completed | [Documentation](./Day-09/README.md) |
 | 10 | CSS and Selectors | ✅ Completed | [View](./Day-10/cv-website/) |
-| 11 | Cascade, Inheritance and Specificity | ⏳ Upcoming | — |
-| 12 | Colors, Fonts and Backgrounds | ⏳ Upcoming | — |
+| 11 | Cascade, Inheritance and Specificity | ✅ Completed | [View](./Day-11/) |
+| 12 | Colors, Fonts and Backgrounds | ✅ Completed | [View](./Day-12/cv-website/) |
 | 13 | CSS Box Model and Display | ⏳ Upcoming | — |
 | 14 | CSS Positioning | ⏳ Upcoming | — |
 | 15 | Flexbox | ⏳ Upcoming | — |
@@ -158,9 +158,9 @@ information and essential services more accessible.
 
 🚧 **In Progress**
 
-Completed: **10 out of 30 days**
+Completed: **12 out of 30 days**
 
-Remaining: **20 days**
+Remaining: **18 days**
 
 This repository will be updated as I complete
 additional challenges.
