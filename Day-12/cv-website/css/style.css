@@ -14,6 +14,12 @@ body {
     text-align: center;
 }
 
+/* Link Styles */
+main a {
+    color: #a8431f;
+    text-decoration: underline;
+}
+
 /* Headings */
 h1, h2, h3 {
     color: rgb(21, 32, 51);
