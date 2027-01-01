@@ -26,9 +26,14 @@ nav a {
     padding: 10px;
     text-decoration: none;
     color: #fff;
-    background-color: #007bff;
+    background-color: #0056b3;
     border-radius: 4px;
     margin: 5px;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background-color: #152033;
 }
 
 .hidden {
